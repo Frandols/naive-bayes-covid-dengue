@@ -1,0 +1,8 @@
+Dry Cough,sour throat,weakness,breathing problem,drowsiness,pain in chest,change in appetide,Loss of sense of smell,Headache,JointPain,Bleeding,fiebre,diagnóstico
+1.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,1.0,1.0,0.0,1.0,Dengue
+1.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,Dengue
+1.0,1.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,COVID-19
+1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,Otro
+1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,1.0,1.0,0.0,1.0,Otro
+1.0,0.0,1.0,1.0,1.0,0.0,0.0,1.0,1.0,1.0,1.0,1.0,Otro
+1,1,1,1,1,1,1,0,0,0,0,1,COVID-19
